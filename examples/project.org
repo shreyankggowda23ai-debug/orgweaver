@@ -1,0 +1,10 @@
+* Project Atlas
+** TODO Write launch post :writing:
+Draft the announcement before Friday. Keep it under 300 words.
+** DONE [#A] Book venue
+** NEXT Ship demo build
+*** TODO Record walkthrough video
+*** WAITING Hardware loaner arrived?
+* Personal
+** TODO Renew passport :admin:
+** DONE Back up laptop
